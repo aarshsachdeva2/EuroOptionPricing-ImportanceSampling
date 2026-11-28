@@ -1,0 +1,32 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Pickle files
+*.pkl
+
+# NumPy files
+*.npy
+*.npz
+
+# Raw datasets
+*.zip
+*.csv
+
+# Extracted options data
+options_data/
+
+# Local processed data
+option_data.pkl
+interest_rates.pkl
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+files_offline.py
